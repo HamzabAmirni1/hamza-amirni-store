@@ -740,6 +740,57 @@
             <i class="fa-solid fa-chevron-up"></i>
         </button>
 
+        <!-- ===== MOBILE BOTTOM NAV ===== -->
+        <nav class="mobile-bottom-nav" id="mobileBottomNav">
+            <a
+                href="#"
+                class="mob-nav-item active"
+                id="mobHome"
+                onclick="
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    return false;
+                "
+            >
+                <i class="fa-solid fa-house"></i>
+                <span>Accueil</span>
+            </a>
+            <a
+                href="#productsSection"
+                class="mob-nav-item"
+                id="mobProducts"
+                onclick="
+                    scrollToProducts();
+                    return false;
+                "
+            >
+                <i class="fa-solid fa-grid-2"></i>
+                <span>Produits</span>
+            </a>
+            <a
+                href="https://wa.me/212624855939?text=Bonjour%20%F0%9F%91%8B%2C%20je%20voudrais%20commander%20!"
+                target="_blank"
+                class="mob-nav-item mob-nav-wa"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Commander</span>
+            </a>
+            <button class="mob-nav-item" id="mobCart" onclick="openCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Panier</span>
+                <span class="mob-cart-badge" id="mobCartBadge">0</span>
+            </button>
+            <button
+                class="mob-nav-item"
+                id="mobMenu"
+                onclick="
+                    document.getElementById('navLinks').classList.toggle('open')
+                "
+            >
+                <i class="fa-solid fa-bars"></i>
+                <span>Menu</span>
+            </button>
+        </nav>
+
         <script src="script.js"></script>
     </body>
 </html>

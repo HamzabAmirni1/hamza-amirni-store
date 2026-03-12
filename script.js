@@ -475,8 +475,16 @@ function updateCartUI() {
   const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
   const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
 
+  // Header badge
   cartCountEl.textContent = totalQty;
   cartTotalEl.textContent = formatPrice(totalPrice);
+
+  // Mobile bottom nav badge
+  const mobBadge = document.getElementById("mobCartBadge");
+  if (mobBadge) {
+    mobBadge.textContent = totalQty;
+    mobBadge.style.display = totalQty > 0 ? "flex" : "none";
+  }
 
   if (cart.length > 0) {
     cartFooterEl.style.display = "block";
@@ -674,6 +682,38 @@ document.addEventListener("click", (e) => {
     navLinksContainer.classList.remove("open");
   }
 });
+
+/* ============================================================
+   12b. MOBILE BOTTOM NAV – Active state on scroll
+   ============================================================ */
+function updateMobileNavActive() {
+  const mobHome = document.getElementById("mobHome");
+  const mobProducts = document.getElementById("mobProducts");
+  const mobMenu = document.getElementById("mobMenu");
+  if (!mobHome) return;
+
+  const productSection = document.getElementById("productsSection");
+  const scrollY = window.scrollY;
+
+  // Remove active from all
+  [mobHome, mobProducts, mobMenu].forEach((el) => {
+    if (el) el.classList.remove("active");
+  });
+
+  if (productSection) {
+    const prodTop = productSection.getBoundingClientRect().top + scrollY - 120;
+    if (scrollY >= prodTop) {
+      mobProducts.classList.add("active");
+    } else {
+      mobHome.classList.add("active");
+    }
+  } else {
+    mobHome.classList.add("active");
+  }
+}
+
+window.addEventListener("scroll", updateMobileNavActive, { passive: true });
+updateMobileNavActive();
 
 /* ============================================================
    13. BACK TO TOP
