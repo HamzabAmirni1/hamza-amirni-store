@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Hamza Amirni Store – Boutique Officielle</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- ===== HEADER ===== -->
+        <header class="header">
+            <div class="header-top">
+                <div class="container header-inner">
+                    <!-- Logo -->
+                    <a href="#" class="logo">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        Hamza Amirni <span>Store</span>
+                    </a>
+
+                    <!-- Search Bar -->
+                    <div class="search-bar">
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Rechercher un produit…"
+                        />
+                        <button id="searchBtn">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+
+                    <!-- Header Actions -->
+                    <div class="header-actions">
+                        <a
+                            href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                            target="_blank"
+                            class="action-btn"
+                            title="Notre canal WhatsApp"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="action-btn" title="Favoris">
+                            <i class="fa-regular fa-heart"></i>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </a>
+                        <button
+                            class="action-btn cart-btn"
+                            id="cartToggle"
+                            title="Panier"
+                        >
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge" id="cartCount">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navbar">
+                <div class="container nav-inner">
+                    <button class="hamburger" id="hamburger">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <ul class="nav-links" id="navLinks">
+                        <li>
+                            <a href="#" class="active" data-filter="all"
+                                >Tous</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#" data-filter="electronics"
+                                >Électronique</a
+                            >
+                        </li>
+                        <li><a href="#" data-filter="fashion">Mode</a></li>
+                        <li><a href="#" data-filter="home">Maison</a></li>
+                        <li><a href="#" data-filter="sport">Sport</a></li>
+                        <li><a href="#" data-filter="beauty">Beauté</a></li>
+                        <li>
+                            <a
+                                href="https://hamzaamirni.netlify.app"
+                                target="_blank"
+                            >
+                                <i class="fa-solid fa-globe"></i> Portfolio
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <!-- ===== SOCIAL TICKER ===== -->
+        <div class="social-ticker">
+            <div class="ticker-inner">
+                <a href="https://instagram.com/hamza_amirni_01" target="_blank">
+                    <i class="fa-brands fa-instagram"></i> @hamza_amirni_01
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://instagram.com/hamza_amirni_02" target="_blank">
+                    <i class="fa-brands fa-instagram"></i> @hamza_amirni_02
+                </a>
+                <span class="ticker-sep">•</span>
+                <a
+                    href="https://www.youtube.com/@Hamzaamirni01"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-youtube"></i> @Hamzaamirni01
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://t.me/hamzaamirni" target="_blank">
+                    <i class="fa-brands fa-telegram"></i> @hamzaamirni
+                </a>
+                <span class="ticker-sep">•</span>
+                <a
+                    href="https://www.facebook.com/profile.php?id=61564527797752"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-facebook-f"></i> Hamza Amirni Store
+                </a>
+                <span class="ticker-sep">•</span>
+                <a
+                    href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-whatsapp"></i> Canal WhatsApp
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://instagram.com/hamza_amirni_01" target="_blank">
+                    <i class="fa-brands fa-instagram"></i> @hamza_amirni_01
+                </a>
+                <span class="ticker-sep">•</span>
+                <a
+                    href="https://www.youtube.com/@Hamzaamirni01"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-youtube"></i> @Hamzaamirni01
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://t.me/hamzaamirni" target="_blank">
+                    <i class="fa-brands fa-telegram"></i> @hamzaamirni
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="mailto:hamzaamirni451@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    hamzaamirni451@gmail.com
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://hamzaamirni.netlify.app" target="_blank">
+                    <i class="fa-solid fa-globe"></i> hamzaamirni.netlify.app
+                </a>
+                <span class="ticker-sep">•</span>
+                <a href="https://instagram.com/hamza_amirni_01" target="_blank">
+                    <i class="fa-brands fa-instagram"></i> @hamza_amirni_01
+                </a>
+                <span class="ticker-sep">•</span>
+                <a
+                    href="https://www.youtube.com/@Hamzaamirni01"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-youtube"></i> @Hamzaamirni01
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== CART SIDEBAR ===== -->
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <aside class="cart-sidebar" id="cartSidebar">
+            <div class="cart-header">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Mon Panier</h2>
+                <button id="closeCart">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="cart-empty">
+                    <i class="fa-solid fa-box-open"></i>
+                    <p>Votre panier est vide</p>
+                </div>
+            </div>
+            <div class="cart-footer" id="cartFooter" style="display: none">
+                <div class="cart-total">
+                    <span>Total :</span>
+                    <strong id="cartTotal">0 MAD</strong>
+                </div>
+                <a
+                    href="https://wa.me/212624855939?text=Bonjour%20%F0%9F%91%8B%2C%20je%20voudrais%20passer%20une%20commande%20sur%20Hamza%20Amirni%20Store%20!"
+                    target="_blank"
+                    class="btn btn-primary btn-full"
+                >
+                    <i class="fa-brands fa-whatsapp"></i> Commander via WhatsApp
+                </a>
+            </div>
+        </aside>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero">
+            <div class="hero-slide active">
+                <div class="container hero-content">
+                    <div class="hero-text">
+                        <span class="hero-badge"
+                            >✨ Boutique Officielle 2025</span
+                        >
+                        <h1>
+                            Bienvenue sur <br /><span>Hamza Amirni Store</span>
+                        </h1>
+                        <p>
+                            Des produits soigneusement sélectionnés par Hamza
+                            Amirni. Qualité, style et livraison rapide au Maroc
+                            — commandez facilement via WhatsApp ou email !
+                        </p>
+                        <div class="hero-buttons">
+                            <button
+                                class="btn btn-white"
+                                onclick="scrollToProducts()"
+                            >
+                                <i class="fa-solid fa-fire"></i> Voir les
+                                produits
+                            </button>
+                            <a
+                                href="https://wa.me/212624855939"
+                                target="_blank"
+                                class="btn btn-outline-white"
+                            >
+                                <i class="fa-brands fa-whatsapp"></i> Nous
+                                contacter
+                            </a>
+                        </div>
+
+                        <!-- Social Quick Links -->
+                        <div class="hero-socials">
+                            <a
+                                href="https://instagram.com/hamza_amirni_01"
+                                target="_blank"
+                                title="Instagram"
+                            >
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a
+                                href="https://www.youtube.com/@Hamzaamirni01"
+                                target="_blank"
+                                title="YouTube"
+                            >
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                            <a
+                                href="https://www.facebook.com/profile.php?id=61564527797752"
+                                target="_blank"
+                                title="Facebook Page"
+                            >
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a
+                                href="https://t.me/hamzaamirni"
+                                target="_blank"
+                                title="Telegram"
+                            >
+                                <i class="fa-brands fa-telegram"></i>
+                            </a>
+                            <a
+                                href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                                target="_blank"
+                                title="Canal WhatsApp"
+                            >
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-icon-wrap">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURES BANNER ===== -->
+        <section class="features-banner">
+            <div class="container features-grid">
+                <div class="feature-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <strong>Livraison rapide</strong>
+                        <span>Partout au Maroc</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <strong>Commande WhatsApp</strong>
+                        <span>Simple et rapide</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <strong>Paiement sécurisé</strong>
+                        <span>Transactions 100% sécurisées</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <div>
+                        <strong>Support 24/7</strong>
+                        <span>Toujours là pour vous aider</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRODUCTS SECTION ===== -->
+        <main class="main-content" id="productsSection">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2>Nos Produits</h2>
+                        <p>
+                            Découvrez la sélection exclusive de Les Contes Dyali
+                        </p>
+                    </div>
+                    <div class="sort-bar">
+                        <label for="sortSelect">Trier par :</label>
+                        <select id="sortSelect">
+                            <option value="default">Par défaut</option>
+                            <option value="price-asc">Prix croissant</option>
+                            <option value="price-desc">Prix décroissant</option>
+                            <option value="name-asc">A – Z</option>
+                            <option value="rating">Mieux notés</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products injected by JS -->
+                </div>
+
+                <!-- No results message -->
+                <div class="no-results" id="noResults" style="display: none">
+                    <i class="fa-solid fa-face-frown"></i>
+                    <p>Aucun produit trouvé.</p>
+                    <button class="btn btn-primary" onclick="resetFilters()">
+                        Réinitialiser les filtres
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- ===== PROMO BANNER ===== -->
+        <section class="promo-banner">
+            <div class="container promo-inner">
+                <div class="promo-text">
+                    <h2>Offre Spéciale 🎉</h2>
+                    <p>
+                        Jusqu'à <strong>50% de réduction</strong> sur une
+                        sélection de produits. Offre limitée — payez en MAD 🇲🇦 !
+                    </p>
+                </div>
+                <a
+                    href="https://wa.me/212624855939?text=Bonjour%20%F0%9F%91%8B%2C%20je%20voudrais%20profiter%20de%20l%27offre%20sp%C3%A9ciale%20sur%20Hamza%20Amirni%20Store%20!"
+                    target="_blank"
+                    class="btn btn-white"
+                >
+                    <i class="fa-brands fa-whatsapp"></i> Commander maintenant
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== SOCIAL MEDIA SECTION ===== -->
+        <section class="social-section">
+            <div class="container">
+                <div class="section-title text-center">
+                    <h2>Suivez-nous</h2>
+                    <p>
+                        Rejoignez notre communauté sur tous nos réseaux sociaux
+                    </p>
+                </div>
+                <div class="social-cards-grid">
+                    <a
+                        href="https://instagram.com/hamza_amirni_01"
+                        target="_blank"
+                        class="social-card instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                        <div>
+                            <strong>Instagram</strong>
+                            <span>@hamza_amirni_01</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://instagram.com/hamza_amirni_02"
+                        target="_blank"
+                        class="social-card instagram2"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                        <div>
+                            <strong>Instagram 2</strong>
+                            <span>@hamza_amirni_02</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/channel/AbbqrMVbExH_EZLD/"
+                        target="_blank"
+                        class="social-card insta-channel"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                        <div>
+                            <strong>Canal Instagram</strong>
+                            <span>Les Contes Dyali</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://www.youtube.com/@Hamzaamirni01"
+                        target="_blank"
+                        class="social-card youtube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                        <div>
+                            <strong>YouTube</strong>
+                            <span>@Hamzaamirni01</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/6kqzuj3y4e"
+                        target="_blank"
+                        class="social-card facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <div>
+                            <strong>Facebook</strong>
+                            <span>Profil personnel</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/profile.php?id=61564527797752"
+                        target="_blank"
+                        class="social-card facebook-page"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <div>
+                            <strong>Page Facebook</strong>
+                            <span>Les Contes Dyali</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                        target="_blank"
+                        class="social-card whatsapp-channel"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div>
+                            <strong>Canal WhatsApp</strong>
+                            <span>Rejoindre le canal</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://chat.whatsapp.com/DDb3fGPuZPB1flLc1BV9gJ"
+                        target="_blank"
+                        class="social-card whatsapp-group"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div>
+                            <strong>Groupe WhatsApp</strong>
+                            <span>Rejoindre le groupe</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://t.me/hamzaamirni"
+                        target="_blank"
+                        class="social-card telegram"
+                    >
+                        <i class="fa-brands fa-telegram"></i>
+                        <div>
+                            <strong>Telegram</strong>
+                            <span>@hamzaamirni</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a
+                        href="https://hamzaamirni.netlify.app"
+                        target="_blank"
+                        class="social-card portfolio"
+                    >
+                        <i class="fa-solid fa-globe"></i>
+                        <div>
+                            <strong>Portfolio</strong>
+                            <span>hamzaamirni.netlify.app</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== NEWSLETTER ===== -->
+        <section class="newsletter">
+            <div class="container newsletter-inner">
+                <div class="newsletter-text">
+                    <h2>
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                        Newsletter
+                    </h2>
+                    <p>
+                        Abonnez-vous pour recevoir les dernières offres et
+                        nouveautés de Les Contes Dyali.
+                    </p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input
+                        type="email"
+                        placeholder="Votre adresse email…"
+                        required
+                    />
+                    <button type="submit" class="btn btn-primary">
+                        S'abonner
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <div class="container footer-grid">
+                <!-- Brand Col -->
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-bag-shopping"></i> Hamza Amirni
+                        <span>Store</span>
+                    </a>
+                    <p>
+                        La boutique officielle de Hamza Amirni. Des produits de
+                        qualité avec une expérience d'achat simple et rapide.
+                    </p>
+                    <div class="social-links">
+                        <a
+                            href="https://www.facebook.com/profile.php?id=61564527797752"
+                            target="_blank"
+                            title="Facebook Page"
+                        >
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a
+                            href="https://instagram.com/hamza_amirni_01"
+                            target="_blank"
+                            title="Instagram"
+                        >
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a
+                            href="https://www.youtube.com/@Hamzaamirni01"
+                            target="_blank"
+                            title="YouTube"
+                        >
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a
+                            href="https://t.me/hamzaamirni"
+                            target="_blank"
+                            title="Telegram"
+                        >
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                        <a
+                            href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                            target="_blank"
+                            title="Canal WhatsApp"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#productsSection">Produits</a></li>
+                        <li>
+                            <a
+                                href="https://hamzaamirni.netlify.app"
+                                target="_blank"
+                                >Portfolio</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.youtube.com/@Hamzaamirni01"
+                                target="_blank"
+                                >YouTube</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.instagram.com/channel/AbbqrMVbExH_EZLD/"
+                                target="_blank"
+                                >Canal Instagram</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-col">
+                    <h4>Aide &amp; Support</h4>
+                    <ul>
+                        <li>
+                            <a
+                                href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                                target="_blank"
+                                >Canal WhatsApp</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="https://chat.whatsapp.com/DDb3fGPuZPB1flLc1BV9gJ"
+                                target="_blank"
+                                >Groupe WhatsApp</a
+                            >
+                        </li>
+                        <li>
+                            <a href="https://t.me/hamzaamirni" target="_blank"
+                                >Telegram</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.facebook.com/6kqzuj3y4e"
+                                target="_blank"
+                                >Facebook</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="https://instagram.com/hamza_amirni_02"
+                                target="_blank"
+                                >Instagram 2</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <a href="https://wa.me/212624855939" target="_blank"
+                                >+212 624 855 939</a
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:hamzaamirni451@gmail.com"
+                                >hamzaamirni451@gmail.com</a
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-instagram"></i>
+                            <a
+                                href="https://instagram.com/hamza_amirni_01"
+                                target="_blank"
+                                >@hamza_amirni_01</a
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-telegram"></i>
+                            <a href="https://t.me/hamzaamirni" target="_blank"
+                                >@hamzaamirni</a
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-globe"></i>
+                            <a
+                                href="https://hamzaamirni.netlify.app"
+                                target="_blank"
+                                >hamzaamirni.netlify.app</a
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            Disponible 7j/7
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 <strong>Hamza Amirni Store</strong>. Tous droits
+                    réservés. Fait avec
+                    <i class="fa-solid fa-heart" style="color: #e74c3c"></i>
+                    au Maroc 🇲🇦
+                </p>
+            </div>
+        </footer>
+
+        <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+        <a
+            href="https://wa.me/212624855939?text=Bonjour%20%F0%9F%91%8B%2C%20je%20voudrais%20en%20savoir%20plus%20sur%20vos%20produits%20!"
+            target="_blank"
+            class="whatsapp-float"
+            title="Contacter sur WhatsApp"
+        >
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <!-- ===== TOAST NOTIFICATION ===== -->
+        <div class="toast" id="toast"></div>
+
+        <!-- ===== BACK TO TOP ===== -->
+        <button class="back-to-top" id="backToTop" title="Haut de page">
+            <i class="fa-solid fa-chevron-up"></i>
+        </button>
+
+        <script src="script.js"></script>
+    </body>
+</html>
