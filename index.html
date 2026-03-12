@@ -63,27 +63,45 @@
                 </div>
             </div>
 
-            <!-- Navigation -->
+            <!-- Navigation Desktop -->
             <nav class="navbar">
                 <div class="container nav-inner">
-                    <button class="hamburger" id="hamburger">
-                        <i class="fa-solid fa-bars"></i>
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span class="ham-line"></span>
+                        <span class="ham-line"></span>
+                        <span class="ham-line"></span>
                     </button>
                     <ul class="nav-links" id="navLinks">
                         <li>
-                            <a href="#" class="active" data-filter="all"
-                                >Tous</a
-                            >
+                            <a href="#" class="active" data-filter="all">
+                                <i class="fa-solid fa-th-large"></i> Tous
+                            </a>
                         </li>
                         <li>
-                            <a href="#" data-filter="electronics"
-                                >Électronique</a
-                            >
+                            <a href="#" data-filter="electronics">
+                                <i class="fa-solid fa-bolt"></i> Électronique
+                            </a>
                         </li>
-                        <li><a href="#" data-filter="fashion">Mode</a></li>
-                        <li><a href="#" data-filter="home">Maison</a></li>
-                        <li><a href="#" data-filter="sport">Sport</a></li>
-                        <li><a href="#" data-filter="beauty">Beauté</a></li>
+                        <li>
+                            <a href="#" data-filter="fashion">
+                                <i class="fa-solid fa-shirt"></i> Mode
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" data-filter="home">
+                                <i class="fa-solid fa-couch"></i> Maison
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" data-filter="sport">
+                                <i class="fa-solid fa-dumbbell"></i> Sport
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" data-filter="beauty">
+                                <i class="fa-solid fa-spa"></i> Beauté
+                            </a>
+                        </li>
                         <li>
                             <a
                                 href="https://hamzaamirni.netlify.app"
@@ -96,6 +114,300 @@
                 </div>
             </nav>
         </header>
+
+        <!-- ===== MOBILE DRAWER MENU ===== -->
+        <div class="drawer-overlay" id="drawerOverlay"></div>
+        <aside class="drawer-menu" id="drawerMenu">
+            <!-- Drawer Header -->
+            <div class="drawer-header">
+                <div class="drawer-brand">
+                    <div class="drawer-avatar">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                    <div>
+                        <p class="drawer-name">
+                            Hamza Amirni <span>Store</span>
+                        </p>
+                        <p class="drawer-sub">🇲🇦 Boutique Officielle</p>
+                    </div>
+                </div>
+                <button class="drawer-close" id="drawerClose">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Drawer Search -->
+            <div class="drawer-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="drawerSearchInput"
+                    placeholder="Rechercher un produit…"
+                />
+            </div>
+
+            <!-- Drawer Categories -->
+            <div class="drawer-section-title">Catégories</div>
+            <ul class="drawer-links">
+                <li style="--i: 0">
+                    <a href="#" class="drawer-link active" data-filter="all">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #6c63ff,
+                                    #a78bfa
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-th-large"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Tous les produits</strong>
+                            <small>Voir toute la boutique</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+                <li style="--i: 1">
+                    <a href="#" class="drawer-link" data-filter="electronics">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #1a6cf0,
+                                    #38bdf8
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-bolt"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Électronique</strong>
+                            <small>Tech & gadgets</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+                <li style="--i: 2">
+                    <a href="#" class="drawer-link" data-filter="fashion">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #ec4899,
+                                    #f97316
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-shirt"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Mode</strong>
+                            <small>Vêtements & accessoires</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+                <li style="--i: 3">
+                    <a href="#" class="drawer-link" data-filter="home">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #10b981,
+                                    #34d399
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-couch"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Maison</strong>
+                            <small>Déco & équipement</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+                <li style="--i: 4">
+                    <a href="#" class="drawer-link" data-filter="sport">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #f59e0b,
+                                    #ef4444
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Sport</strong>
+                            <small>Fitness & outdoor</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+                <li style="--i: 5">
+                    <a href="#" class="drawer-link" data-filter="beauty">
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #a855f7,
+                                    #ec4899
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-spa"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Beauté</strong>
+                            <small>Soins & cosmétiques</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Drawer Links Extra -->
+            <div class="drawer-section-title" style="margin-top: 0.5rem">
+                Liens
+            </div>
+            <ul class="drawer-links">
+                <li style="--i: 6">
+                    <a
+                        href="https://hamzaamirni.netlify.app"
+                        target="_blank"
+                        class="drawer-link"
+                    >
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #1a6cf0,
+                                    #1458cc
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-globe"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Portfolio</strong>
+                            <small>hamzaamirni.netlify.app</small>
+                        </span>
+                        <i
+                            class="fa-solid fa-arrow-up-right-from-square drawer-arrow"
+                        ></i>
+                    </a>
+                </li>
+                <li style="--i: 7">
+                    <a
+                        href="mailto:hamzaamirni451@gmail.com"
+                        class="drawer-link"
+                    >
+                        <span
+                            class="drawer-icon"
+                            style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #ea4335,
+                                    #fbbc05
+                                );
+                            "
+                        >
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+                        <span class="drawer-link-text">
+                            <strong>Email</strong>
+                            <small>hamzaamirni451@gmail.com</small>
+                        </span>
+                        <i class="fa-solid fa-chevron-right drawer-arrow"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Drawer Social -->
+            <div class="drawer-section-title" style="margin-top: 0.5rem">
+                Réseaux sociaux
+            </div>
+            <div class="drawer-socials">
+                <a
+                    href="https://instagram.com/hamza_amirni_01"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="
+                        background: linear-gradient(
+                            135deg,
+                            #833ab4,
+                            #fd1d1d,
+                            #fcb045
+                        );
+                    "
+                    title="Instagram"
+                >
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a
+                    href="https://www.youtube.com/@Hamzaamirni01"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="background: #ff0000"
+                    title="YouTube"
+                >
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a
+                    href="https://www.facebook.com/profile.php?id=61564527797752"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="background: #1877f2"
+                    title="Facebook"
+                >
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a
+                    href="https://t.me/hamzaamirni"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="background: #2aabee"
+                    title="Telegram"
+                >
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a
+                    href="https://wa.me/212624855939"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="background: #25d366"
+                    title="WhatsApp"
+                >
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a
+                    href="https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
+                    target="_blank"
+                    class="dsoc-btn"
+                    style="background: #075e54"
+                    title="Canal WhatsApp"
+                >
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <!-- Drawer Footer -->
+            <div class="drawer-footer">
+                <p>&copy; 2025 <strong>Hamza Amirni Store</strong> 🇲🇦</p>
+            </div>
+        </aside>
 
         <!-- ===== SOCIAL TICKER ===== -->
         <div class="social-ticker">

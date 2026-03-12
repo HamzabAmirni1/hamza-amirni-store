@@ -670,18 +670,98 @@ function scrollToProducts() {
 }
 
 /* ============================================================
-   12. HAMBURGER MENU (Mobile)
+   12. DRAWER MENU (Beautiful Mobile Menu)
    ============================================================ */
-hamburger.addEventListener("click", () => {
-  navLinksContainer.classList.toggle("open");
+const drawerMenu = document.getElementById("drawerMenu");
+const drawerOverlay = document.getElementById("drawerOverlay");
+const drawerClose = document.getElementById("drawerClose");
+const drawerSearchInput = document.getElementById("drawerSearchInput");
+
+function openDrawer() {
+  drawerMenu.classList.add("open");
+  drawerOverlay.classList.add("active");
+  hamburger.classList.add("open");
+  document.body.style.overflow = "hidden";
+  // focus search after animation
+  setTimeout(() => drawerSearchInput && drawerSearchInput.focus(), 380);
+}
+
+function closeDrawer() {
+  drawerMenu.classList.remove("open");
+  drawerOverlay.classList.remove("active");
+  hamburger.classList.remove("open");
+  document.body.style.overflow = "";
+}
+
+// Toggle on hamburger click
+hamburger.addEventListener("click", (e) => {
+  e.stopPropagation();
+  drawerMenu.classList.contains("open") ? closeDrawer() : openDrawer();
 });
 
-// Close menu when clicking outside
-document.addEventListener("click", (e) => {
-  if (!hamburger.contains(e.target) && !navLinksContainer.contains(e.target)) {
-    navLinksContainer.classList.remove("open");
+// Close on overlay click
+drawerOverlay.addEventListener("click", closeDrawer);
+
+// Close button inside drawer
+if (drawerClose) drawerClose.addEventListener("click", closeDrawer);
+
+// Close on Escape key (extend existing keydown listener)
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    closeDrawer();
+    closeCart();
   }
 });
+
+// Drawer search → sync with main search input and filter
+if (drawerSearchInput) {
+  drawerSearchInput.addEventListener("input", () => {
+    currentSearch = drawerSearchInput.value;
+    if (searchInput) searchInput.value = drawerSearchInput.value;
+    renderProducts();
+    if (currentSearch.trim() !== "") scrollToProducts();
+  });
+  drawerSearchInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      closeDrawer();
+      scrollToProducts();
+    }
+  });
+}
+
+// Drawer category links
+document.querySelectorAll(".drawer-link[data-filter]").forEach((link) => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const filter = link.dataset.filter;
+    if (!filter) return;
+
+    currentFilter = filter;
+
+    // Update active state on drawer links
+    document.querySelectorAll(".drawer-link[data-filter]").forEach((l) => {
+      l.classList.remove("active");
+    });
+    link.classList.add("active");
+
+    // Sync desktop nav active state
+    navLinks.forEach((l) => {
+      l.classList.toggle("active", l.dataset.filter === filter);
+    });
+
+    renderProducts();
+    closeDrawer();
+    scrollToProducts();
+  });
+});
+
+// Mobile bottom-nav "Menu" button → opens drawer
+const mobMenuBtn = document.getElementById("mobMenu");
+if (mobMenuBtn) {
+  mobMenuBtn.addEventListener("click", () => {
+    drawerMenu.classList.contains("open") ? closeDrawer() : openDrawer();
+  });
+}
 
 /* ============================================================
    12b. MOBILE BOTTOM NAV – Active state on scroll
